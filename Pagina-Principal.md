@@ -1,0 +1,4 @@
+* Faturamento
+* Financeiro
+* Compras
+
